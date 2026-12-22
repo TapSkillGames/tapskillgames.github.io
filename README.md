@@ -1,2 +1,2 @@
 # tapskillgames.github.io
-My developer page for TapSkillGames
+Mobile Apps & Games for Android

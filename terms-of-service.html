@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d0a">
+<title>Terms of Service | Push of Faith | TapSkillGames</title>
+<meta name="description" content="Terms of Service for Push of Faith, developed and published by TapSkillGames.">
+
+<style>
+:root {
+    --bg: #090d0a;
+    --panel: #111813;
+    --panel2: #151e18;
+    --green: #a6ff4d;
+    --text: #edf3ed;
+    --muted: #a0aca2;
+    --border: #27352b;
+}
+
+* { box-sizing: border-box; scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, Arial, sans-serif;
+    line-height: 1.7;
+}
+
+a { color: var(--green); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+header {
+    height: 76px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0d130f;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    color: var(--green);
+    font-weight: 900;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.logo span { color: white; }
+
+.header-link {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.hero {
+    padding: 75px 20px 65px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 50% 0%, #244020 0%, transparent 65%),
+        linear-gradient(180deg, #101911, var(--bg));
+    border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--green);
+    background: #1b2b19;
+    border: 1px solid #36512c;
+    border-radius: 30px;
+    padding: 6px 15px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    margin: 20px 0 10px;
+    font-size: clamp(36px, 6vw, 54px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.hero h1 span { color: var(--green); }
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.updated {
+    margin-top: 22px;
+    color: #849188;
+    font-size: 12px;
+}
+
+.layout {
+    max-width: 1160px;
+    margin: 55px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 245px minmax(0, 1fr);
+    gap: 35px;
+    align-items: start;
+}
+
+.sidebar {
+    position: sticky;
+    top: 25px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 22px 18px;
+}
+
+.sidebar h3 {
+    margin: 0 0 15px;
+    color: var(--green);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.sidebar a {
+    display: block;
+    padding: 8px 10px;
+    margin: 3px 0;
+    border-radius: 6px;
+    color: #aeb9b0;
+    font-size: 12px;
+    transition: .2s;
+}
+
+.sidebar a:hover {
+    background: #1b291d;
+    color: var(--green);
+    text-decoration: none;
+}
+
+.content { min-width: 0; }
+
+.intro {
+    padding: 25px 28px;
+    background: linear-gradient(135deg, #17251a, #111813);
+    border: 1px solid #344b32;
+    border-radius: 13px;
+    margin-bottom: 25px;
+}
+
+.intro strong { color: var(--green); }
+
+.intro p {
+    margin: 8px 0 0;
+    color: #c3cec4;
+    font-size: 14px;
+}
+
+.section {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 27px 29px;
+    margin-bottom: 18px;
+    scroll-margin-top: 25px;
+}
+
+.section h2 {
+    margin: 0 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 19px;
+    color: var(--text);
+}
+
+.number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    background: #23351f;
+    color: var(--green);
+    border: 1px solid #3c5832;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.section p, .section li {
+    color: #b8c4ba;
+    font-size: 14px;
+}
+
+.section p { margin: 10px 0; }
+
+.section ul {
+    padding-left: 21px;
+    margin: 12px 0;
+}
+
+.section li { margin: 7px 0; }
+
+.section strong { color: #e6eee6; }
+
+.callout {
+    background: #19251b;
+    border-left: 3px solid var(--green);
+    padding: 17px 20px;
+    border-radius: 5px 9px 9px 5px;
+    margin-top: 17px;
+}
+
+.callout p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.service {
+    padding: 15px 17px;
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    margin: 12px 0;
+}
+
+.service strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.service p { margin: 0; }
+
+.contact {
+    background: linear-gradient(135deg, #1b2a1d, #121a14);
+    border: 1px solid #3a5232;
+    border-radius: 13px;
+    padding: 28px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.contact h2 {
+    color: var(--green);
+    margin-top: 0;
+}
+
+.contact p {
+    color: #c0ccc1;
+    font-size: 14px;
+}
+
+.email {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 11px 20px;
+    border-radius: 7px;
+    background: var(--green);
+    color: #10180d;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.email:hover {
+    background: #c0ff83;
+    text-decoration: none;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 30px 20px;
+    text-align: center;
+    color: #829087;
+    font-size: 12px;
+}
+
+footer a { margin: 0 8px; }
+
+@media (max-width: 800px) {
+    .layout {
+        grid-template-columns: 1fr;
+        margin-top: 30px;
+        gap: 20px;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2px;
+    }
+
+    .hero { padding: 55px 20px; }
+}
+
+@media (max-width: 480px) {
+    header { padding: 0 20px; }
+    .logo { font-size: 19px; }
+    .header-link { font-size: 12px; }
+    .layout { padding: 0 14px; }
+    .section { padding: 21px 18px; }
+    .intro { padding: 21px; }
+    .sidebar nav { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">TAPSKILL<span>GAMES</span></a>
+    <a href="index.html" class="header-link">← Back to Home</a>
+</header>
+
+<section class="hero">
+    <div class="eyebrow">Fair Play & Transparency</div>
+    <h1>Terms of <span>Service</span></h1>
+    <p>
+        Please read these terms before playing Push of Faith,
+        a mobile game developed and published by TapSkillGames.
+    </p>
+    <div class="updated">Effective December 26, 2026 · Last updated December 26, 2026</div>
+</section>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h3>On this page</h3>
+        <nav>
+            <a href="#introduction">Introduction</a>
+            <a href="#use">Use of the Game</a>
+            <a href="#advertising">Advertising & AdMob</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#ownership">Intellectual Property</a>
+            <a href="#warranty">Disclaimer of Warranties</a>
+            <a href="#liability">Limitation of Liability</a>
+            <a href="#third-party">Third-Party Services</a>
+            <a href="#changes">Updates & Changes</a>
+            <a href="#termination">Termination</a>
+            <a href="#law">Governing Law</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+
+        <div class="intro" id="introduction">
+            <strong>Welcome to Push of Faith.</strong>
+            <p>
+                These Terms of Service govern your access to and use of
+                Push of Faith (the "Game"), developed and published by
+                TapSkillGames ("we", "us", or "our"). By downloading,
+                installing or using the Game, you agree to these terms.
+                If you do not agree, please discontinue using the Game
+                and uninstall it from your device.
+            </p>
+        </div>
+
+        <section class="section" id="use">
+            <h2><span class="number">01</span> Use of the Game</h2>
+            <p>
+                Push of Faith is provided for personal entertainment purposes.
+                You agree to use the Game only for its intended purpose and
+                in accordance with applicable laws.
+            </p>
+            <ul>
+                <li>Do not use the Game for unlawful purposes.</li>
+                <li>Do not attempt to modify, reverse engineer or interfere with the Game.</li>
+                <li>Do not attempt to exploit, damage or disrupt the Game or its functionality.</li>
+                <li>Do not copy, distribute or commercially exploit the Game without permission.</li>
+            </ul>
+            <p>
+                You are responsible for ensuring that your use of the Game
+                complies with the laws and regulations applicable to you.
+            </p>
+        </section>
+
+        <section class="section" id="advertising">
+            <h2><span class="number">02</span> Advertising & Google AdMob</h2>
+            <p>
+                Push of Faith is supported by advertisements provided
+                exclusively through Google AdMob, a third-party advertising
+                service operated by Google.
+            </p>
+            <p>
+                Advertisements may appear in the Game. Google AdMob may
+                collect and process certain information, including device
+                identifiers and advertising-related data, to provide,
+                measure and improve advertising services.
+            </p>
+            <p>
+                Depending on your location, applicable laws, device settings
+                and consent preferences, advertisements may be personalized
+                or non-personalized.
+            </p>
+            <div class="callout">
+                <p>
+                    <strong>Third-party advertisements:</strong> TapSkillGames
+                    does not control the content, availability or accuracy
+                    of advertisements displayed by Google AdMob.
+                </p>
+            </div>
+            <p>
+                Any interaction with an advertisement, including purchases
+                or visits to external websites, is between you and the
+                relevant third party. TapSkillGames is not responsible for
+                third-party products, services or advertised content.
+            </p>
+            <p>
+                Learn more:
+                <a href="https://policies.google.com/technologies/ads"
+                   target="_blank" rel="noopener noreferrer">
+                    Google Advertising Policy ↗
+                </a>
+            </p>
+        </section>
+
+        <section class="section" id="privacy">
+            <h2><span class="number">03</span> Privacy</h2>
+            <p>
+                The Game does not require user registration, account creation
+                or the submission of personal profile information.
+            </p>
+            <p>
+                Google AdMob may automatically collect certain information
+                for advertising, measurement, fraud prevention and related
+                purposes. The handling of such information is subject to
+                Google's applicable privacy policies and your available
+                privacy choices.
+            </p>
+            <p>
+                For more information, please review Google's
+                <a href="https://policies.google.com/privacy"
+                   target="_blank" rel="noopener noreferrer">Privacy Policy ↗</a>
+                and
+                <a href="https://policies.google.com/technologies/ads"
+                   target="_blank" rel="noopener noreferrer">Advertising Policy ↗</a>.
+            </p>
+        </section>
+
+        <section class="section" id="ownership">
+            <h2><span class="number">04</span> Intellectual Property</h2>
+            <p>
+                Unless otherwise stated, the original game content, designs,
+                graphics, artwork, software, logos and other materials
+                included in Push of Faith are owned by TapSkillGames or
+                licensed to us and are protected by applicable intellectual
+                property laws.
+            </p>
+            <p>
+                You may not reproduce, distribute, modify, publicly display,
+                reverse engineer or commercially exploit any part of the
+                Game without prior written permission, except where
+                applicable law expressly permits it.
+            </p>
+        </section>
+
+        <section class="section" id="warranty">
+            <h2><span class="number">05</span> Disclaimer of Warranties</h2>
+            <p>
+                The Game is provided on an "AS IS" and "AS AVAILABLE" basis,
+                without warranties of any kind, whether express or implied,
+                to the maximum extent permitted by applicable law.
+            </p>
+            <p>TapSkillGames does not guarantee that:</p>
+            <ul>
+                <li>The Game will always be available or operate without interruption.</li>
+                <li>The Game will be compatible with every device or operating system.</li>
+                <li>All errors, defects or technical issues will be corrected.</li>
+                <li>The Game will meet every user's individual expectations.</li>
+            </ul>
+        </section>
+
+        <section class="section" id="liability">
+            <h2><span class="number">06</span> Limitation of Liability</h2>
+            <p>
+                To the maximum extent permitted by applicable law,
+                TapSkillGames shall not be liable for indirect, incidental,
+                special, consequential or other damages arising from or
+                related to your use of, or inability to use, the Game.
+            </p>
+            <p>
+                Nothing in these Terms excludes or limits any liability
+                that cannot legally be excluded or limited, or any
+                consumer rights that cannot be waived under applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="third-party">
+            <h2><span class="number">07</span> Third-Party Services</h2>
+            <p>
+                The Game uses Google AdMob to display advertisements.
+                Third-party services are governed by their own terms,
+                conditions and privacy policies.
+            </p>
+            <p>
+                TapSkillGames is not responsible for the operation,
+                availability, content or policies of third-party services.
+            </p>
+            <div class="service">
+                <strong>Google Terms of Service</strong>
+                <p>
+                    <a href="https://policies.google.com/terms"
+                       target="_blank" rel="noopener noreferrer">Read Google's Terms of Service ↗</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="changes">
+            <h2><span class="number">08</span> Updates & Changes</h2>
+            <p>
+                TapSkillGames may update, modify, suspend or discontinue
+                Push of Faith or any part of its functionality at any time,
+                subject to applicable law.
+            </p>
+            <p>
+                We may revise these Terms of Service when necessary.
+                Updated terms will be published on this page with a
+                revised "Last Updated" date.
+            </p>
+            <p>
+                Your continued use of the Game after revised terms become
+                effective constitutes acceptance of those terms, to the
+                extent permitted by applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="termination">
+            <h2><span class="number">09</span> Termination</h2>
+            <p>
+                You may stop using Push of Faith at any time by uninstalling
+                it from your device.
+            </p>
+            <p>
+                TapSkillGames may discontinue the Game or restrict its
+                availability where reasonably necessary, subject to
+                applicable law.
+            </p>
+        </section>
+
+        <section class="section" id="law">
+            <h2><span class="number">10</span> Governing Law</h2>
+            <p>
+                These Terms shall be governed by and interpreted in
+                accordance with the applicable laws of the jurisdiction
+                in which TapSkillGames operates, without prejudice to
+                mandatory consumer protection rights that apply in your
+                country or region.
+            </p>
+        </section>
+
+        <section class="contact section" id="contact">
+            <h2>Questions About These Terms?</h2>
+            <p>
+                If you have questions, concerns or requests regarding
+                these Terms of Service or Push of Faith, please contact us.
+            </p>
+            <p><strong>Game: Push of Faith</strong></p>
+            <p><strong>Developer: TapSkillGames</strong></p>
+            <a class="email" href="mailto:tapskillgames@gmail.com">
+                Contact TapSkillGames
+            </a>
+        </section>
+
+    </main>
+</div>
+
+<footer>
+    <div>© 2026 TapSkillGames. All rights reserved.</div>
+    <p>
+        <a href="index.html">Home</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+    </p>
+</footer>
+
+</body>
+</html>
